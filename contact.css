@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.container{
+    width: 40%;
+    height: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container-list label{
+    justify-content: flex-start;
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: sans-serif;
+    line-height: 10px;
+}
+.container-list input{
+    justify-content: flex-end;
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: sans-serif;
+}

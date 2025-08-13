@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gaming Website</title>
+    <link rel="icon" href="images/img-9.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <section class="header">
+        <div class="header-left">
+            <img src="images/logo.png" alt="logo.png">
+            <button class="products">Products</button>
+        </div>
+        <div class="menu-bar">
+            <p><a href="#NEXUS">NEXUS</a></p>
+            <p><a href="#VAULT">VAULT</a></p>
+            <p><a href="#">ABOUT</a></p>
+            <p><a href="#">SERVICES</a></p>
+            <p><a href="#">CONTACT</a></p>
+        </div>
+    </section>
+
+    <section class="home-page autoblur">
+        <div class="home-page-content">
+            <h1>REDEFINE</h1>
+            <p>Enter the metagame Layer <br> Unleash the Player Economy</p>
+            <button onclick="playTrailer()" class="trailer">Watch Trailer</button>
+            <div id="trailerContainer">
+                <video src="videos/vvideo-6.mp4" id="trailerVideo" controls></video>
+            </div>
+            <button class="next">Next</button>
+             <video src="videos/video-9.mp4" loop autoplay muted plays-line class="video-playing"> </video>
+        </div>
+        <div class="home-page-bottom">
+            <h1>Gaming</h1>
+        </div>
+    </section>
+
+    <section class="first-page" id="NEXUS">
+        <p class="welcome">Welcome  to zentry</p>
+        <div class="autoblur">
+            <h1> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DISCOVER THE WORLD'S <br> LARGEST SHARED ADVENTURE</h1>
+        </div>
+        <div class="stone">
+            <img src="images/stone.png" alt="stone.png" class="stone-stone">
+            <img src="images/img-1.webp" alt="first-page-image" class="stone-main autozoom">
+        </div>
+        <h3>Game of Games begins-your life, now an epic MMORPG </h3>
+        <p class="para">Zentry unites every player from countless games and platforms <br> &nbsp;&nbsp;&nbsp;&nbsp; both digital and physically, into a unified Play Economy </p>
+    </section>
+
+    <div class="container" id="VAULT">
+        <section id="about" class="about-section">
+            <h3>Info the Metagame Layer</h3>
+            <div class="info-cards">
+                <div class="card">
+                    <h1>RADIANT</h1>
+                    <p>An anime and Gaming inspired NFT collections - the IP primed for expansion.</p>
+                    <video src="videos/video-1.mp4" autoplay muted loop plays-inline></video>
+                    <button>COMING SOON</button>
+                </div>
+                <div class="card">
+                    <h1>ZIGMA</h1>
+                    <p>An anime and Gaming inspired NFT collections - the IP primed for expansion.</p>
+                    <video src="videos/video-2.mp4" autoplay muted loop plays-inline></video>
+                    <button>COMING SOON</button>
+                </div>
+                <div class="card">
+                    <h1>NEXUS</h1>
+                    <p>An anime and Gaming inspired NFT collections - the IP primed for expansion.</p>
+                    <video src="videos/video-3.mp4" autoplay muted loop plays-inline></video>
+                    <button>COMING SOON</button>
+                </div>
+                <div class="card">
+                    <h1>AZUL</h1>
+                    <p>An anime and Gaming inspired NFT collections - the IP primed for expansion.</p>
+                    <video src="videos/video-4.mp4" autoplay muted loop plays-inline></video>
+                    <button>COMING SOON</button>
+                </div>
+                <div class="card">
+                    <video src="videos/video-5.mp4" autoplay muted loop plays-inline></video>
+                </div>
+                <div class="card">
+                    <h1>MORE COMING SOON</h1>s
+                </div>
+            </div>
+        </section>
+    </div>
+    <div class="contact">
+        <section class="contact-section">
+            <p>Join Zentry</p>
+            <div class="autoblur">
+                <h1>&nbsp;&nbsp;&nbsp;LET'S BUILD THE &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NEW ERA OF GAMING TOGETHER</h1>
+            </div>
+            <button>CONTACT US</button>
+            <img class="img1" src="images/swordman.webp" alt="contact-image">
+            <img class="img2" src="images/img-2.webp" alt="contact-image">
+            <img class="img3" src="images/img-3.webp" alt="contact-image">
+        </section>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
